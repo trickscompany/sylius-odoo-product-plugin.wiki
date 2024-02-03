@@ -29,7 +29,7 @@ This is an automatically generated documentation for **Documentation**.
 
 | Class | Description |
 |-------|-------------|
-| [`GetProducts`](GetProducts) | |
+| [`GetProducts`](GetProducts) | Test Commentaire|
 | [`GetProductsCount`](GetProductsCount) | |
 
 ### \Fabit\SyliusOdooProductPlugin\Api\Tax
