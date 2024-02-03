@@ -21,7 +21,7 @@ This is an automatically generated documentation for **Documentation**.
 | Class | Description |
 |-------|-------------|
 | [`GetCategory`](GetCategory) | Classe pour récupérer les categories.|
-| [`GetCategoryCount`](GetCategoryCount) | |
+| [`GetCategoryCount`](GetCategoryCount) | Do not edit or add to this file if you wish to upgrade Fab IT Sylius Odoo Product Sync Plugin to newer<br />versions in the future.|
 
 ### \Fabit\SyliusOdooProductPlugin\Api\Product
 
