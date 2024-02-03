@@ -12,7 +12,7 @@ This is an automatically generated documentation for **Documentation**.
 
 | Class | Description |
 |-------|-------------|
-| [`SyliusOdooProductPlugin`](SyliusOdooProductPlugin) | |
+| [`SyliusOdooProductPlugin`](SyliusOdooProductPlugin) | Juste un autre test pour vérifier.|
 
 ### \Fabit\SyliusOdooProductPlugin\Api\Category
 
