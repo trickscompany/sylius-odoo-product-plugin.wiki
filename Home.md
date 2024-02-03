@@ -57,7 +57,7 @@ This is an automatically generated documentation for **Documentation**.
 
 | Class | Description |
 |-------|-------------|
-| [`OdooController`](OdooController) | |
+| [`OdooController`](OdooController) | Controller Odoo Import|
 | [`OdooProductSyncController`](OdooProductSyncController) | |
 
 ### \Fabit\SyliusOdooProductPlugin\DataTransformer
