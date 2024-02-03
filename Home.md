@@ -1,15 +1,10 @@
-
 ***
 
 # Documentation
 
-
-
 This is an automatically generated documentation for **Documentation**.
 
-
 ## Namespaces
-
 
 ### \Fabit\SyliusOdooProductPlugin
 
@@ -17,10 +12,7 @@ This is an automatically generated documentation for **Documentation**.
 
 | Class | Description |
 |-------|-------------|
-| [`SyliusOdooProductPlugin`](./classes/Fabit/SyliusOdooProductPlugin/SyliusOdooProductPlugin.md) | |
-
-
-
+| [`SyliusOdooProductPlugin`](SyliusOdooProductPlugin) | |
 
 ### \Fabit\SyliusOdooProductPlugin\Api\Category
 
@@ -28,11 +20,8 @@ This is an automatically generated documentation for **Documentation**.
 
 | Class | Description |
 |-------|-------------|
-| [`GetCategory`](./classes/Fabit/SyliusOdooProductPlugin/Api/Category/GetCategory.md) | Classe pour récupérer les categories.|
-| [`GetCategoryCount`](./classes/Fabit/SyliusOdooProductPlugin/Api/Category/GetCategoryCount.md) | |
-
-
-
+| [`GetCategory`](GetCategory) | Classe pour récupérer les categories.|
+| [`GetCategoryCount`](GetCategoryCount) | |
 
 ### \Fabit\SyliusOdooProductPlugin\Api\Product
 
@@ -40,11 +29,8 @@ This is an automatically generated documentation for **Documentation**.
 
 | Class | Description |
 |-------|-------------|
-| [`GetProducts`](./classes/Fabit/SyliusOdooProductPlugin/Api/Product/GetProducts.md) | |
-| [`GetProductsCount`](./classes/Fabit/SyliusOdooProductPlugin/Api/Product/GetProductsCount.md) | |
-
-
-
+| [`GetProducts`](GetProducts) | |
+| [`GetProductsCount`](GetProductsCount) | |
 
 ### \Fabit\SyliusOdooProductPlugin\Api\Tax
 
@@ -52,11 +38,8 @@ This is an automatically generated documentation for **Documentation**.
 
 | Class | Description |
 |-------|-------------|
-| [`GetTax`](./classes/Fabit/SyliusOdooProductPlugin/Api/Tax/GetTax.md) | |
-| [`GetTaxCount`](./classes/Fabit/SyliusOdooProductPlugin/Api/Tax/GetTaxCount.md) | |
-
-
-
+| [`GetTax`](GetTax) | |
+| [`GetTaxCount`](GetTaxCount) | |
 
 ### \Fabit\SyliusOdooProductPlugin\Cli
 
@@ -64,12 +47,9 @@ This is an automatically generated documentation for **Documentation**.
 
 | Class | Description |
 |-------|-------------|
-| [`ImportCategoris`](./classes/Fabit/SyliusOdooProductPlugin/Cli/ImportCategoris.md) | |
-| [`ImportProducts`](./classes/Fabit/SyliusOdooProductPlugin/Cli/ImportProducts.md) | |
-| [`ImportTaxes`](./classes/Fabit/SyliusOdooProductPlugin/Cli/ImportTaxes.md) | |
-
-
-
+| [`ImportCategoris`](ImportCategoris) | |
+| [`ImportProducts`](ImportProducts) | |
+| [`ImportTaxes`](ImportTaxes) | |
 
 ### \Fabit\SyliusOdooProductPlugin\Controller
 
@@ -77,11 +57,8 @@ This is an automatically generated documentation for **Documentation**.
 
 | Class | Description |
 |-------|-------------|
-| [`OdooController`](./classes/Fabit/SyliusOdooProductPlugin/Controller/OdooController.md) | |
-| [`OdooProductSyncController`](./classes/Fabit/SyliusOdooProductPlugin/Controller/OdooProductSyncController.md) | |
-
-
-
+| [`OdooController`](OdooController) | |
+| [`OdooProductSyncController`](OdooProductSyncController) | |
 
 ### \Fabit\SyliusOdooProductPlugin\DataTransformer
 
@@ -89,19 +66,15 @@ This is an automatically generated documentation for **Documentation**.
 
 | Class | Description |
 |-------|-------------|
-| [`CategoryDataTransformer`](./classes/Fabit/SyliusOdooProductPlugin/DataTransformer/CategoryDataTransformer.md) | |
-| [`DataTransformer`](./classes/Fabit/SyliusOdooProductPlugin/DataTransformer/DataTransformer.md) | |
-| [`ProductDataTransformer`](./classes/Fabit/SyliusOdooProductPlugin/DataTransformer/ProductDataTransformer.md) | |
-
-
+| [`CategoryDataTransformer`](CategoryDataTransformer) | |
+| [`DataTransformer`](DataTransformer) | |
+| [`ProductDataTransformer`](ProductDataTransformer) | |
 
 #### Interfaces
 
 | Interface | Description |
 |-----------|-------------|
-| [`DataTransformerInterface`](./classes/Fabit/SyliusOdooProductPlugin/DataTransformer/DataTransformerInterface.md) | |
-
-
+| [`DataTransformerInterface`](DataTransformerInterface) | |
 
 ### \Fabit\SyliusOdooProductPlugin\DependencyInjection
 
@@ -109,11 +82,8 @@ This is an automatically generated documentation for **Documentation**.
 
 | Class | Description |
 |-------|-------------|
-| [`Configuration`](./classes/Fabit/SyliusOdooProductPlugin/DependencyInjection/Configuration.md) | |
-| [`SyliusOdooProductExtension`](./classes/Fabit/SyliusOdooProductPlugin/DependencyInjection/SyliusOdooProductExtension.md) | |
-
-
-
+| [`Configuration`](Configuration) | |
+| [`SyliusOdooProductExtension`](SyliusOdooProductExtension) | |
 
 ### \Fabit\SyliusOdooProductPlugin\Downloader
 
@@ -121,17 +91,13 @@ This is an automatically generated documentation for **Documentation**.
 
 | Class | Description |
 |-------|-------------|
-| [`ImageDownloader`](./classes/Fabit/SyliusOdooProductPlugin/Downloader/ImageDownloader.md) | |
-
-
+| [`ImageDownloader`](ImageDownloader) | |
 
 #### Interfaces
 
 | Interface | Description |
 |-----------|-------------|
-| [`ImageDownloaderInterface`](./classes/Fabit/SyliusOdooProductPlugin/Downloader/ImageDownloaderInterface.md) | |
-
-
+| [`ImageDownloaderInterface`](ImageDownloaderInterface) | |
 
 ### \Fabit\SyliusOdooProductPlugin\Entity
 
@@ -139,10 +105,7 @@ This is an automatically generated documentation for **Documentation**.
 
 | Class | Description |
 |-------|-------------|
-| [`OdooProductPluginLog`](./classes/Fabit/SyliusOdooProductPlugin/Entity/OdooProductPluginLog.md) | |
-
-
-
+| [`OdooProductPluginLog`](OdooProductPluginLog) | |
 
 ### \Fabit\SyliusOdooProductPlugin\Exceptions
 
@@ -150,10 +113,7 @@ This is an automatically generated documentation for **Documentation**.
 
 | Class | Description |
 |-------|-------------|
-| [`AttributeNotFoundException`](./classes/Fabit/SyliusOdooProductPlugin/Exceptions/AttributeNotFoundException.md) | |
-
-
-
+| [`AttributeNotFoundException`](AttributeNotFoundException) | |
 
 ### \Fabit\SyliusOdooProductPlugin\Importer
 
@@ -161,21 +121,17 @@ This is an automatically generated documentation for **Documentation**.
 
 | Class | Description |
 |-------|-------------|
-| [`CategoryImporter`](./classes/Fabit/SyliusOdooProductPlugin/Importer/CategoryImporter.md) | |
-| [`ProductImporter`](./classes/Fabit/SyliusOdooProductPlugin/Importer/ProductImporter.md) | |
-| [`TaxImporter`](./classes/Fabit/SyliusOdooProductPlugin/Importer/TaxImporter.md) | |
-
-
+| [`CategoryImporter`](CategoryImporter) | |
+| [`ProductImporter`](ProductImporter) | |
+| [`TaxImporter`](TaxImporter) | |
 
 #### Interfaces
 
 | Interface | Description |
 |-----------|-------------|
-| [`CategoryImporterInterface`](./classes/Fabit/SyliusOdooProductPlugin/Importer/CategoryImporterInterface.md) | |
-| [`ProductImporterInterface`](./classes/Fabit/SyliusOdooProductPlugin/Importer/ProductImporterInterface.md) | |
-| [`TaxImporterInterface`](./classes/Fabit/SyliusOdooProductPlugin/Importer/TaxImporterInterface.md) | |
-
-
+| [`CategoryImporterInterface`](CategoryImporterInterface) | |
+| [`ProductImporterInterface`](ProductImporterInterface) | |
+| [`TaxImporterInterface`](TaxImporterInterface) | |
 
 ### \Fabit\SyliusOdooProductPlugin\Menu
 
@@ -183,10 +139,7 @@ This is an automatically generated documentation for **Documentation**.
 
 | Class | Description |
 |-------|-------------|
-| [`AdminMenuListener`](./classes/Fabit/SyliusOdooProductPlugin/Menu/AdminMenuListener.md) | |
-
-
-
+| [`AdminMenuListener`](AdminMenuListener) | |
 
 ### \Fabit\SyliusOdooProductPlugin\Message
 
@@ -194,15 +147,12 @@ This is an automatically generated documentation for **Documentation**.
 
 | Class | Description |
 |-------|-------------|
-| [`ImportOdooCategorisMessage`](./classes/Fabit/SyliusOdooProductPlugin/Message/ImportOdooCategorisMessage.md) | |
-| [`ImportOdooCategoryMessage`](./classes/Fabit/SyliusOdooProductPlugin/Message/ImportOdooCategoryMessage.md) | |
-| [`ImportOdooProductMessage`](./classes/Fabit/SyliusOdooProductPlugin/Message/ImportOdooProductMessage.md) | |
-| [`ImportOdooProductsMessage`](./classes/Fabit/SyliusOdooProductPlugin/Message/ImportOdooProductsMessage.md) | |
-| [`ImportOdooTaxMessage`](./classes/Fabit/SyliusOdooProductPlugin/Message/ImportOdooTaxMessage.md) | |
-| [`ImportOdooTaxesMessage`](./classes/Fabit/SyliusOdooProductPlugin/Message/ImportOdooTaxesMessage.md) | |
-
-
-
+| [`ImportOdooCategorisMessage`](ImportOdooCategorisMessage) | |
+| [`ImportOdooCategoryMessage`](ImportOdooCategoryMessage) | |
+| [`ImportOdooProductMessage`](ImportOdooProductMessage) | |
+| [`ImportOdooProductsMessage`](ImportOdooProductsMessage) | |
+| [`ImportOdooTaxMessage`](ImportOdooTaxMessage) | |
+| [`ImportOdooTaxesMessage`](ImportOdooTaxesMessage) | |
 
 ### \Fabit\SyliusOdooProductPlugin\MessageHandler
 
@@ -210,15 +160,12 @@ This is an automatically generated documentation for **Documentation**.
 
 | Class | Description |
 |-------|-------------|
-| [`ImportOdooCategorisMessageHandler`](./classes/Fabit/SyliusOdooProductPlugin/MessageHandler/ImportOdooCategorisMessageHandler.md) | |
-| [`ImportOdooCategoryMessageHandler`](./classes/Fabit/SyliusOdooProductPlugin/MessageHandler/ImportOdooCategoryMessageHandler.md) | |
-| [`ImportOdooProductMessageHandler`](./classes/Fabit/SyliusOdooProductPlugin/MessageHandler/ImportOdooProductMessageHandler.md) | |
-| [`ImportOdooProductsMessageHandler`](./classes/Fabit/SyliusOdooProductPlugin/MessageHandler/ImportOdooProductsMessageHandler.md) | |
-| [`ImportOdooTaxMessageHandler`](./classes/Fabit/SyliusOdooProductPlugin/MessageHandler/ImportOdooTaxMessageHandler.md) | |
-| [`ImportOdooTaxesMessageHandler`](./classes/Fabit/SyliusOdooProductPlugin/MessageHandler/ImportOdooTaxesMessageHandler.md) | |
-
-
-
+| [`ImportOdooCategorisMessageHandler`](ImportOdooCategorisMessageHandler) | |
+| [`ImportOdooCategoryMessageHandler`](ImportOdooCategoryMessageHandler) | |
+| [`ImportOdooProductMessageHandler`](ImportOdooProductMessageHandler) | |
+| [`ImportOdooProductsMessageHandler`](ImportOdooProductsMessageHandler) | |
+| [`ImportOdooTaxMessageHandler`](ImportOdooTaxMessageHandler) | |
+| [`ImportOdooTaxesMessageHandler`](ImportOdooTaxesMessageHandler) | |
 
 ### \Fabit\SyliusOdooProductPlugin\Model
 
@@ -226,13 +173,10 @@ This is an automatically generated documentation for **Documentation**.
 
 | Class | Description |
 |-------|-------------|
-| [`Data`](./classes/Fabit/SyliusOdooProductPlugin/Model/Data.md) | |
-| [`Product`](./classes/Fabit/SyliusOdooProductPlugin/Model/Product.md) | |
-| [`ProductAttribute`](./classes/Fabit/SyliusOdooProductPlugin/Model/ProductAttribute.md) | |
-| [`Tax`](./classes/Fabit/SyliusOdooProductPlugin/Model/Tax.md) | |
-
-
-
+| [`Data`](Data) | |
+| [`Product`](Product) | |
+| [`ProductAttribute`](ProductAttribute) | |
+| [`Tax`](Tax) | |
 
 ### \Fabit\SyliusOdooProductPlugin\Repository
 
@@ -240,17 +184,13 @@ This is an automatically generated documentation for **Documentation**.
 
 | Class | Description |
 |-------|-------------|
-| [`OdooProductPluginLogRepository`](./classes/Fabit/SyliusOdooProductPlugin/Repository/OdooProductPluginLogRepository.md) | |
-
-
+| [`OdooProductPluginLogRepository`](OdooProductPluginLogRepository) | |
 
 #### Interfaces
 
 | Interface | Description |
 |-----------|-------------|
-| [`OdooProductPluginLogRepositoryInterface`](./classes/Fabit/SyliusOdooProductPlugin/Repository/OdooProductPluginLogRepositoryInterface.md) | |
-
-
+| [`OdooProductPluginLogRepositoryInterface`](OdooProductPluginLogRepositoryInterface) | |
 
 ### \Fabit\SyliusOdooProductPlugin\Resolver
 
@@ -258,49 +198,41 @@ This is an automatically generated documentation for **Documentation**.
 
 | Class | Description |
 |-------|-------------|
-| [`ChannelPricingResolver`](./classes/Fabit/SyliusOdooProductPlugin/Resolver/ChannelPricingResolver.md) | |
-| [`ImageResolver`](./classes/Fabit/SyliusOdooProductPlugin/Resolver/ImageResolver.md) | |
-| [`ProductAttributeResolver`](./classes/Fabit/SyliusOdooProductPlugin/Resolver/ProductAttributeResolver.md) | |
-| [`ProductAttributeValueResolver`](./classes/Fabit/SyliusOdooProductPlugin/Resolver/ProductAttributeValueResolver.md) | |
-| [`ProductResolver`](./classes/Fabit/SyliusOdooProductPlugin/Resolver/ProductResolver.md) | |
-| [`ProductTaxonResolver`](./classes/Fabit/SyliusOdooProductPlugin/Resolver/ProductTaxonResolver.md) | |
-| [`ProductVariantResolver`](./classes/Fabit/SyliusOdooProductPlugin/Resolver/ProductVariantResolver.md) | |
-| [`ShippingCategoryResolver`](./classes/Fabit/SyliusOdooProductPlugin/Resolver/ShippingCategoryResolver.md) | |
-| [`TaxCategoryResolver`](./classes/Fabit/SyliusOdooProductPlugin/Resolver/TaxCategoryResolver.md) | |
-| [`TaxRateResolver`](./classes/Fabit/SyliusOdooProductPlugin/Resolver/TaxRateResolver.md) | |
-
-
+| [`ChannelPricingResolver`](ChannelPricingResolver) | |
+| [`ImageResolver`](ImageResolver) | |
+| [`ProductAttributeResolver`](ProductAttributeResolver) | |
+| [`ProductAttributeValueResolver`](ProductAttributeValueResolver) | |
+| [`ProductResolver`](ProductResolver) | |
+| [`ProductTaxonResolver`](ProductTaxonResolver) | |
+| [`ProductVariantResolver`](ProductVariantResolver) | |
+| [`ShippingCategoryResolver`](ShippingCategoryResolver) | |
+| [`TaxCategoryResolver`](TaxCategoryResolver) | |
+| [`TaxRateResolver`](TaxRateResolver) | |
 
 #### Interfaces
 
 | Interface | Description |
 |-----------|-------------|
-| [`ChannelPricingResolverInterface`](./classes/Fabit/SyliusOdooProductPlugin/Resolver/ChannelPricingResolverInterface.md) | |
-| [`ImageResolverInterface`](./classes/Fabit/SyliusOdooProductPlugin/Resolver/ImageResolverInterface.md) | |
-| [`ProductAttributeResolverInterface`](./classes/Fabit/SyliusOdooProductPlugin/Resolver/ProductAttributeResolverInterface.md) | |
-| [`ProductAttributeValueResolverInterface`](./classes/Fabit/SyliusOdooProductPlugin/Resolver/ProductAttributeValueResolverInterface.md) | |
-| [`ProductResolverInterface`](./classes/Fabit/SyliusOdooProductPlugin/Resolver/ProductResolverInterface.md) | |
-| [`ProductTaxonResolverInterface`](./classes/Fabit/SyliusOdooProductPlugin/Resolver/ProductTaxonResolverInterface.md) | |
-| [`ProductVariantResolverInterface`](./classes/Fabit/SyliusOdooProductPlugin/Resolver/ProductVariantResolverInterface.md) | |
-| [`ShippingCategoryResolverInterface`](./classes/Fabit/SyliusOdooProductPlugin/Resolver/ShippingCategoryResolverInterface.md) | |
-| [`TaxCategoryResolverInterface`](./classes/Fabit/SyliusOdooProductPlugin/Resolver/TaxCategoryResolverInterface.md) | |
-| [`TaxRateResolverInterface`](./classes/Fabit/SyliusOdooProductPlugin/Resolver/TaxRateResolverInterface.md) | |
-
-
+| [`ChannelPricingResolverInterface`](ChannelPricingResolverInterface) | |
+| [`ImageResolverInterface`](ImageResolverInterface) | |
+| [`ProductAttributeResolverInterface`](ProductAttributeResolverInterface) | |
+| [`ProductAttributeValueResolverInterface`](ProductAttributeValueResolverInterface) | |
+| [`ProductResolverInterface`](ProductResolverInterface) | |
+| [`ProductTaxonResolverInterface`](ProductTaxonResolverInterface) | |
+| [`ProductVariantResolverInterface`](ProductVariantResolverInterface) | |
+| [`ShippingCategoryResolverInterface`](ShippingCategoryResolverInterface) | |
+| [`TaxCategoryResolverInterface`](TaxCategoryResolverInterface) | |
+| [`TaxRateResolverInterface`](TaxRateResolverInterface) | |
 
 ### \Fabit\SyliusOdooProductPlugin\Traits
-
-
 
 #### Traits
 
 | Trait | Description |
 |-------|-------------|
-| [`ProductTrait`](./classes/Fabit/SyliusOdooProductPlugin/Traits/ProductTrait.md) | Test DR Doc|
-| [`ProductVariantTrait`](./classes/Fabit/SyliusOdooProductPlugin/Traits/ProductVariantTrait.md) | |
-
-
-
+| [`ProductTrait`](ProductTrait) | Test DR Doc|
+| [`ProductVariantTrait`](ProductVariantTrait) | |
 
 ***
+
 > Automatically generated on 2024-02-03
